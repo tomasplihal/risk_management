@@ -252,21 +252,21 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#block-a-understanding-operational-loss-patterns" id="toc-block-a-understanding-operational-loss-patterns" class="nav-link active" data-scroll-target="#block-a-understanding-operational-loss-patterns">Block A: Understanding Operational Loss Patterns</a>
+  <li><a href="#block-a-where-the-losses-come-from" id="toc-block-a-where-the-losses-come-from" class="nav-link active" data-scroll-target="#block-a-where-the-losses-come-from">Block A: Where the Losses Come From</a>
   <ul class="collapse">
-  <li><a href="#theory-operational-risk-definition" id="toc-theory-operational-risk-definition" class="nav-link" data-scroll-target="#theory-operational-risk-definition">Theory: Operational Risk Definition</a></li>
-  <li><a href="#activity-1-loss-data-analysis" id="toc-activity-1-loss-data-analysis" class="nav-link" data-scroll-target="#activity-1-loss-data-analysis">Activity 1: Loss Data Analysis</a></li>
-  <li><a href="#theory-loss-frequency-and-severity-distributions" id="toc-theory-loss-frequency-and-severity-distributions" class="nav-link" data-scroll-target="#theory-loss-frequency-and-severity-distributions">Theory: Loss Frequency and Severity Distributions</a></li>
+  <li><a href="#activity-1-loss-data" id="toc-activity-1-loss-data" class="nav-link" data-scroll-target="#activity-1-loss-data">Activity 1: Loss Data</a></li>
+  <li><a href="#theory-frequency-and-severity" id="toc-theory-frequency-and-severity" class="nav-link" data-scroll-target="#theory-frequency-and-severity">Theory: Frequency and Severity</a></li>
   </ul></li>
-  <li><a href="#block-b-calculating-regulatory-capital-under-sma" id="toc-block-b-calculating-regulatory-capital-under-sma" class="nav-link" data-scroll-target="#block-b-calculating-regulatory-capital-under-sma">Block B: Calculating Regulatory Capital under SMA</a>
+  <li><a href="#block-b-capital-for-operational-risk" id="toc-block-b-capital-for-operational-risk" class="nav-link" data-scroll-target="#block-b-capital-for-operational-risk">Block B: Capital for Operational Risk</a>
   <ul class="collapse">
-  <li><a href="#theory-the-standardized-measurement-approach-sma" id="toc-theory-the-standardized-measurement-approach-sma" class="nav-link" data-scroll-target="#theory-the-standardized-measurement-approach-sma">Theory: The Standardized Measurement Approach (SMA)</a></li>
-  <li><a href="#activity-2-sma-capital-calculation" id="toc-activity-2-sma-capital-calculation" class="nav-link" data-scroll-target="#activity-2-sma-capital-calculation">Activity 2: SMA Capital Calculation</a></li>
+  <li><a href="#activity-2-sma-capital" id="toc-activity-2-sma-capital" class="nav-link" data-scroll-target="#activity-2-sma-capital">Activity 2: SMA Capital</a></li>
+  <li><a href="#theory-the-standardised-measurement-approach" id="toc-theory-the-standardised-measurement-approach" class="nav-link" data-scroll-target="#theory-the-standardised-measurement-approach">Theory: The Standardised Measurement Approach</a></li>
   </ul></li>
-  <li><a href="#block-c-preventing-operational-risk-losses" id="toc-block-c-preventing-operational-risk-losses" class="nav-link" data-scroll-target="#block-c-preventing-operational-risk-losses">Block C: Preventing Operational Risk Losses</a>
+  <li><a href="#block-c-preventing-losses" id="toc-block-c-preventing-losses" class="nav-link" data-scroll-target="#block-c-preventing-losses">Block C: Preventing Losses</a>
   <ul class="collapse">
-  <li><a href="#activity-3-risk-controls-and-kris" id="toc-activity-3-risk-controls-and-kris" class="nav-link" data-scroll-target="#activity-3-risk-controls-and-kris">Activity 3: Risk Controls and KRIs</a></li>
-  <li><a href="#theory-block-c-risk-control-and-self-assessment-rcsa" id="toc-theory-block-c-risk-control-and-self-assessment-rcsa" class="nav-link" data-scroll-target="#theory-block-c-risk-control-and-self-assessment-rcsa">Theory Block C: Risk Control and Self-Assessment (RCSA)</a></li>
+  <li><a href="#case-study-société-générale-january-2008" id="toc-case-study-société-générale-january-2008" class="nav-link" data-scroll-target="#case-study-société-générale-january-2008">Case Study: Société Générale (January 2008)</a></li>
+  <li><a href="#theory-controls-and-key-risk-indicators" id="toc-theory-controls-and-key-risk-indicators" class="nav-link" data-scroll-target="#theory-controls-and-key-risk-indicators">Theory: Controls and Key Risk Indicators</a></li>
+  <li><a href="#case-study-tsb-april-2018" id="toc-case-study-tsb-april-2018" class="nav-link" data-scroll-target="#case-study-tsb-april-2018">Case Study: TSB (April 2018)</a></li>
   </ul></li>
   <li><a href="#key-takeaways" id="toc-key-takeaways" class="nav-link" data-scroll-target="#key-takeaways">Key Takeaways</a></li>
   </ul>
@@ -312,449 +312,517 @@ References
 </ul>
 </div>
 </div>
-<p><strong>Learning Outcomes (Master Level):</strong></p>
+<p><strong>Learning Outcomes:</strong></p>
 <ul>
-<li>Categorize operational losses using Basel’s framework and analyze their frequency–severity patterns</li>
-<li>Calculate Standardized Measurement Approach (SMA) capital requirements, including sensitivity to loss experience</li>
-<li>Design and critically assess Key Risk Indicators (KRIs) within an RCSA framework</li>
+<li>Classify operational losses by the seven Basel event types and describe their frequency and severity</li>
+<li>Explain why a few events account for most of the loss, and what this means for controls and for capital</li>
+<li>Calculate the operational risk capital of a bank under the standardised measurement approach, in its EU and its Basel version, and its sensitivity to the loss history</li>
+<li>Assess key risk indicators and choose between prevention, insurance and capital</li>
 </ul>
-<section id="block-a-understanding-operational-loss-patterns" class="level2">
-<h2 class="anchored" data-anchor-id="block-a-understanding-operational-loss-patterns">Block A: Understanding Operational Loss Patterns</h2>
-<section id="theory-operational-risk-definition" class="level3">
-<h3 class="anchored" data-anchor-id="theory-operational-risk-definition">Theory: Operational Risk Definition</h3>
-<p>Operational risk refers to potential losses from failed internal processes, human errors, system failures, or external events. Unlike credit or market risk, operational risk is challenging to quantify due to its diverse and unpredictable nature.</p>
-<div class="callout callout-style-default callout-tip callout-titled" title="Basel Definition">
+<p>The guest lecture covered operational risk in an insurance company. This chapter summarises the main ideas from the side of a bank and adds two calculations. Block A looks at where operational losses come from. Block B turns the loss history into a capital requirement. Block C deals with prevention, which matters more than capital.</p>
+<p>Both activities use one workbook, with one sheet per activity:</p>
+<p><a href="data/week_10_operational_risk.xlsx" download="" class="btn btn-primary"> <i class="bi bi-download"></i> Download Week 10 Data </a></p>
+<p>Blue cells are inputs and yellow cells mark the key results. In the sheet <code>Losses</code> the results are already calculated. In the sheet <code>SMA</code> you build the formulas in the empty cells next to the labels, and the last table then fills in by itself.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Key Concepts">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Basel Definition
+Key Concepts
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><em>“The risk of loss resulting from inadequate or failed internal processes, people, and systems, or from external events.”</em></p>
-<ul>
-<li><strong>Includes</strong>: Legal risk (lawsuits, regulatory penalties)</li>
-<li><strong>Excludes</strong>: Reputation risk, strategic decision risks</li>
-</ul>
+<p><strong>Operational risk:</strong> the risk of loss from inadequate or failed internal processes, people and systems, or from external events. The definition includes legal risk. It excludes strategic risk and reputational risk.</p>
+<p><strong>Seven event types</strong> (Basel):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 47%">
+<col style="width: 52%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Event type</th>
+<th style="text-align: left;">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Internal fraud</td>
+<td style="text-align: left;">Rogue trading, embezzlement</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">External fraud</td>
+<td style="text-align: left;">Phishing, card skimming, forged loan documents</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Employment practices and workplace safety</td>
+<td style="text-align: left;">Discrimination lawsuit, workplace injury</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Clients, products and business practices</td>
+<td style="text-align: left;">Mis-selling, money laundering, breach of rules</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Damage to physical assets</td>
+<td style="text-align: left;">Fire, flood, vandalism</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Business disruption and system failures</td>
+<td style="text-align: left;">IT outage, failed software release</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Execution, delivery and process management</td>
+<td style="text-align: left;">Data entry error, failed settlement</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three differences from market and credit risk:</strong> the bank does not choose the exposure and earns no return for it; the risk has no upper limit that a position size would set; and the data are scarce exactly where the losses are largest.</p>
 </div>
 </div>
-<section id="the-seven-basel-categories" class="level4">
-<h4 class="anchored" data-anchor-id="the-seven-basel-categories">The Seven Basel Categories</h4>
-<p>Basel III classified operational risks into seven distinct types:</p>
-<ol type="1">
-<li><p><strong>Internal Fraud</strong>: Intentional acts by employees to deceive or circumvent laws. <em>(Examples: Unauthorized trading, insider trading, embezzlement)</em></p></li>
-<li><p><strong>External Fraud</strong>: Fraudulent activities by third parties <em>(Examples: Cyber attacks, phishing, robbery)</em></p></li>
-<li><p><strong>Employment Practices and Workplace Safety</strong>: Violations of employment laws <em>(Examples: Discrimination lawsuits, wrongful termination, workplace injuries)</em></p></li>
-<li><p><strong>Clients, Products, and Business Practices</strong>: Failures in professional obligations or product design <em>(Examples: Regulatory violations, data breaches, money laundering, mis-selling)</em></p></li>
-<li><p><strong>Damage to Physical Assets</strong>: Loss or damage from natural disasters or external events <em>(Examples: Fires, floods, earthquakes, terrorism)</em></p></li>
-<li><p><strong>Business Disruption and System Failures</strong>: Disruption from IT or infrastructure failures <em>(Examples: System outages, cyberattacks, hardware failures, power outages)</em></p></li>
-<li><p><strong>Execution, Delivery, and Process Management</strong>: Failed transaction processing or process management <em>(Examples: Data entry errors, settlement failures, payment processing errors)</em></p></li>
-</ol>
+<section id="block-a-where-the-losses-come-from" class="level2">
+<h2 class="anchored" data-anchor-id="block-a-where-the-losses-come-from">Block A: Where the Losses Come From</h2>
+<p>A bank records thousands of operational loss events. Most are small and repeat every year. A few are very large and happen once. A risk manager needs to know which type of event belongs to which group, because the two groups call for different answers.</p>
+<section id="activity-1-loss-data" class="level3">
+<h3 class="anchored" data-anchor-id="activity-1-loss-data">Activity 1: Loss Data</h3>
+<p>Sheet <code>Losses</code>. You are an operational risk analyst at EuroBank. The sheet holds the bank’s 113 loss events of €1 million or more from the last ten years (2016–2025).</p>
+<p><strong>Task 1.1: Classify</strong></p>
+<p>The first seven events have no event type. Choose one of the seven Basel event types for each (the cells have a drop-down list). The tables to the right of the data are already calculated, and they update as you classify.</p>
+<p><strong>Task 1.2: Frequency and severity</strong></p>
+<p>The first table shows, for each event type, the number of events, the total loss, the average loss, the share of all events and the share of the total loss.</p>
+<ul>
+<li>Which event type happens most often? Which costs the most?</li>
+<li>Which event types are frequent and small? Which are rare and large?</li>
+</ul>
+<p><strong>Task 1.3: The tail</strong></p>
+<p>The second and third tables show the mean, the median and the largest loss, the share of the five largest events, and the loss of each year.</p>
+<ul>
+<li>Why is the mean so far above the median?</li>
+<li>What share of the total loss comes from the five largest events?</li>
+<li>In how many of the ten years was the loss below the average annual loss?</li>
+<li>The number of events per year is also in the table. Which is more stable from year to year, the number of events or the loss?</li>
+</ul>
+<p><strong>Task 1.4: One project</strong></p>
+<p>The bank has the budget for one project. Project A automates payment processing and halves the losses from execution errors. Project B tightens the approval of new products and sales practices and halves the losses from clients, products and business practices. Which project saves more per year? Which saving are you more sure of?</p>
 </section>
-</section>
-<section id="activity-1-loss-data-analysis" class="level3">
-<h3 class="anchored" data-anchor-id="activity-1-loss-data-analysis">Activity 1: Loss Data Analysis</h3>
-<p>You are a newly appointed operational risk analyst at a major European bank. Your risk committee has asked you to analyze the bank’s operational loss history over the past decade.</p>
-<p><a href="data/week_10_operational_risk.xlsx" download="" class="btn btn-primary"> <i class="bi bi-download"></i> Download Operational Risk Data </a></p>
-<p>Open the Excel file and navigate to <strong>Activity_1_Loss_Data</strong> sheet.</p>
-<p><strong>Task 1.1</strong> Focus first on the <strong>top 7 loss events</strong>, where the Basel category column is intentionally left blank. Categorize each of these 7 operational losses using Basel’s seven categories.</p>
-<p><em>Note: Some losses may seem to fit multiple categories—use your judgment to identify the primary operational risk cause.</em></p>
-<p><strong>Task 1.2</strong> After completing Task 1.1 (i.e., filling in the Basel categories for the top 7 rows), use the <strong>full dataset</strong> (all rows in the sheet) to quantify and interpret patterns across Basel categories:</p>
-<ul>
-<li>In Excel, compute for each Basel category: (i) number of events, (ii) average loss severity, and (iii) share of total losses.</li>
-</ul>
-<p>Then discuss:</p>
-<ul>
-<li>Which categories show <strong>high-frequency, low-severity</strong> patterns?</li>
-<li>Which categories show <strong>low-frequency, high-severity</strong> patterns?</li>
-<li>What implications do these patterns have for risk management strategy? Which category would you prioritize for controls vs.&nbsp;capital?</li>
-</ul>
-<p><strong>Task 1.3</strong> Looking at the distribution of all loss amounts in the full dataset:</p>
-<ul>
-<li>How would you describe its shape (symmetric vs.&nbsp;skewed, thin-tailed vs.&nbsp;heavy-tailed)?</li>
-<li>Compute the mean and standard deviation and compare them to the median and 95th percentile – what do these summary statistics tell you about tail risk?</li>
-<li>Why does this matter for operational risk modeling and for capital requirements?</li>
-</ul>
-</section>
-<section id="theory-loss-frequency-and-severity-distributions" class="level3">
-<h3 class="anchored" data-anchor-id="theory-loss-frequency-and-severity-distributions">Theory: Loss Frequency and Severity Distributions</h3>
-<p>Your analysis in Activity 1 revealed a fundamental characteristic of operational risk: losses are <strong>not normally distributed</strong>. Most losses are small, but a few are catastrophic—this is known as a <strong>heavy-tailed distribution</strong>.</p>
-<p>From a modeling perspective, operational losses are often treated using a <strong>loss distribution approach (LDA)</strong>: separate models for how often losses occur and how large they are when they occur, combined into an annual loss distribution. Even without running a full LDA model, it is useful to explicitly distinguish between two dimensions:</p>
-<ul>
-<li><strong>Frequency</strong>: How often do losses occur? (daily data entry errors vs.&nbsp;rare cyber breaches)</li>
-<li><strong>Severity</strong>: How large are losses when they occur? (€500K settlement vs.&nbsp;€85M hacking incident)</li>
-</ul>
-<p>This creates four operational risk profiles that you can already see in your Excel summary from Activity 1:</p>
+<section id="theory-frequency-and-severity" class="level3">
+<h3 class="anchored" data-anchor-id="theory-frequency-and-severity">Theory: Frequency and Severity</h3>
+<p>The loss of a year is the result of two things: how many events happen (<strong>frequency</strong>) and how large each of them is (<strong>severity</strong>). The two are largely unrelated, and they divide operational risk into two worlds:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 39%">
+<col style="width: 43%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Frequent and small</th>
+<th style="text-align: left;">Rare and large</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Typical events</td>
+<td style="text-align: left;">Execution errors, card fraud, IT outages</td>
+<td style="text-align: left;">Rogue trading, mis-selling, fines</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Loss of a year</td>
+<td style="text-align: left;">Stable, close to its average</td>
+<td style="text-align: left;">Zero in most years, very large in a few</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Data</td>
+<td style="text-align: left;">Plenty, from the bank’s own records</td>
+<td style="text-align: left;">A handful of events, often none</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Covered by</td>
+<td style="text-align: left;">Pricing and the annual budget</td>
+<td style="text-align: left;">Capital and insurance</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Managed by</td>
+<td style="text-align: left;">Automation, process improvement</td>
+<td style="text-align: left;">Controls, limits, culture, scenario analysis</td>
+</tr>
+</tbody>
+</table>
+<p>The distribution of operational losses has a long right tail. Compared with the other risks (Hull, Table 28.1):</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 30%">
 <col style="width: 29%">
+<col style="width: 12%">
+<col style="width: 32%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Profile</th>
-<th style="text-align: center;">Frequency</th>
-<th style="text-align: center;">Severity</th>
-<th style="text-align: center;">Management Approach</th>
-<th style="text-align: center;">Examples</th>
+<th style="text-align: left;">Risk</th>
+<th style="text-align: center;">Standard deviation</th>
+<th style="text-align: center;">Skewness</th>
+<th style="text-align: center;">Kurtosis (fat tails)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">High-Frequency, Low-Severity</td>
-<td style="text-align: center;">Common</td>
-<td style="text-align: center;">Small</td>
-<td style="text-align: center;">Process improvement, automation</td>
-<td style="text-align: center;">System outages, processing errors</td>
+<td style="text-align: left;">Market risk</td>
+<td style="text-align: center;">High</td>
+<td style="text-align: center;">Zero</td>
+<td style="text-align: center;">Low</td>
 </tr>
 <tr class="even">
-<td style="text-align: center;">Low-Frequency, Low-Severity</td>
-<td style="text-align: center;">Rare</td>
-<td style="text-align: center;">Small</td>
-<td style="text-align: center;">Accept or transfer (insurance)</td>
-<td style="text-align: center;">Phishing attacks, minor fraud</td>
+<td style="text-align: left;">Credit risk</td>
+<td style="text-align: center;">Moderate</td>
+<td style="text-align: center;">Moderate</td>
+<td style="text-align: center;">Moderate</td>
 </tr>
 <tr class="odd">
-<td style="text-align: center;">High-Frequency, High-Severity</td>
-<td style="text-align: center;">Common</td>
-<td style="text-align: center;">Large</td>
-<td style="text-align: center;">Priority control investment</td>
-<td style="text-align: center;">(Rare - requires urgent action)</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">Low-Frequency, High-Severity</td>
-<td style="text-align: center;">Rare</td>
-<td style="text-align: center;">Large</td>
-<td style="text-align: center;">Capital buffer + scenario analysis</td>
-<td style="text-align: center;">Ransomware, major cyber incidents</td>
+<td style="text-align: left;">Operational risk</td>
+<td style="text-align: center;">Low</td>
+<td style="text-align: center;">High</td>
+<td style="text-align: center;">High</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Key Insight</strong>: Different risk profiles require different management strategies. High-frequency losses need process improvements and automation, while low-frequency/high-severity losses require capital buffers, insurance, and scenario analysis.</p>
-<section id="modeling-challenges-and-data-limitations" class="level4">
-<h4 class="anchored" data-anchor-id="modeling-challenges-and-data-limitations">Modeling Challenges and Data Limitations</h4>
-<p>While sophisticated statistical models exist for operational risk (using Poisson distributions for frequency and lognormal distributions for severity), operational risk presents unique challenges:</p>
+<p>A bank’s own ten years of data say little about the tail, because the largest possible loss has usually not happened yet. Two sources fill the gap:</p>
 <ul>
-<li><strong>Data scarcity</strong>: Rare, severe events have few historical observations</li>
-<li><strong>Changing risk landscape</strong>: New technologies create risks not present in historical data</li>
-<li><strong>Interdependencies</strong>: Operational failures can trigger market, liquidity, and credit risks</li>
+<li><strong>External data:</strong> losses of other banks, shared through data consortia or collected from public sources and scaled to the size of the bank</li>
+<li><strong>Scenario analysis:</strong> managers and experts estimate the frequency and severity of events that have not happened at the bank, such as a cyber attack that stops payments for a week</li>
 </ul>
-<p>These modeling challenges led regulators to develop the <strong>Standardized Measurement Approach (SMA)</strong>. Rather than requiring bank-specific LDA models under the Advanced Measurement Approach (AMA), SMA provides a practical, standardized framework using bank size and actual loss history to determine capital requirements.</p>
+<p><strong>Key Takeaway:</strong> The average annual loss describes almost no actual year. Most years are far below it and a few are far above. The frequent events decide the budget; the rare events decide the capital, and sometimes the survival of the bank.</p>
 </section>
 </section>
-</section>
-<section id="block-b-calculating-regulatory-capital-under-sma" class="level2">
-<h2 class="anchored" data-anchor-id="block-b-calculating-regulatory-capital-under-sma">Block B: Calculating Regulatory Capital under SMA</h2>
-<section id="theory-the-standardized-measurement-approach-sma" class="level3">
-<h3 class="anchored" data-anchor-id="theory-the-standardized-measurement-approach-sma">Theory: The Standardized Measurement Approach (SMA)</h3>
-<p>Regulators require banks to hold capital against potential operational losses. The <strong>Standardized Measurement Approach (SMA)</strong> is Basel’s methodology for calculating this capital requirement. Introduced in December 2017 and implemented in January 2023, the SMA replaced earlier approaches (including the Advanced Measurement Approach, or AMA) with a single, consistent methodology applicable to all banks.</p>
-<p>Conceptually, SMA can be viewed as a <strong>regulatory proxy</strong> for a high-confidence loss measure (similar to a 99.9% VaR/ES) that is easier to implement and compare across institutions.</p>
-<section id="overview-of-the-sma-framework" class="level4">
-<h4 class="anchored" data-anchor-id="overview-of-the-sma-framework">Overview of the SMA Framework</h4>
-<p>The SMA combines two elements:</p>
-<ol type="1">
-<li><strong>Size-based capital</strong>: The Business Indicator Component (BIC) scales with bank size and complexity</li>
-<li><strong>Loss-based adjustment</strong>: The Internal Loss Multiplier (ILM) adjusts capital based on actual loss experience</li>
-</ol>
-<p><span class="math display">\[
-\text{Operational Risk Capital} = \text{BIC} \times \text{ILM}
-\]</span></p>
-<p>Let’s examine each component systematically.</p>
-</section>
-<section id="component-1-the-business-indicator-bi" class="level4">
-<h4 class="anchored" data-anchor-id="component-1-the-business-indicator-bi">Component 1: The Business Indicator (BI)</h4>
-<p>The <strong>Business Indicator</strong> measures bank size and operational complexity through three categories of financial activity:</p>
-<p><span class="math display">\[
-\text{BI} = \text{ILDC} + \text{SC} + \text{FC}
-\]</span></p>
-<p>where:</p>
+<section id="block-b-capital-for-operational-risk" class="level2">
+<h2 class="anchored" data-anchor-id="block-b-capital-for-operational-risk">Block B: Capital for Operational Risk</h2>
+<p>Until 2023 large banks could calculate operational risk capital with their own models. The results differed so widely between similar banks that regulators replaced the models with one formula for all banks: the <strong>standardised measurement approach (SMA)</strong>. Basel builds it from two inputs, the size of the bank and its loss history. The European Union uses the size alone.</p>
+<section id="activity-2-sma-capital" class="level3">
+<h3 class="anchored" data-anchor-id="activity-2-sma-capital">Activity 2: SMA Capital</h3>
+<p>Sheet <code>SMA</code>. The sheet shows the income statement of EuroBank, averaged over the last three years.</p>
+<p><strong>Task 2.1: Size</strong></p>
+<p>Calculate the three components of the business indicator and the business indicator itself. The trading book made a loss. Does this lower the business indicator?</p>
+<p><strong>Task 2.2: The capital of an EU bank</strong></p>
 <ul>
-<li>ILDC <span class="math inline">\(\dots\)</span> Interest, Leases, Dividend Component</li>
-<li>SC <span class="math inline">\(\dots\)</span> Services Component</li>
-<li>FC <span class="math inline">\(\dots\)</span> Financial Component</li>
+<li>Calculate the business indicator component (BIC). In the EU this is the operational risk capital</li>
+<li>Express it in % of the business indicator and convert it into risk-weighted assets</li>
 </ul>
-<p><span class="math display">\[
-\text{ILDC} = |\text{Interest Income} - \text{Interest Expense}| + \text{Dividend Income}
-\]</span></p>
-<p><span class="math display">\[
-\text{SC} = \text{Fee Income} + \text{Other Service Income}
-\]</span></p>
-<p><span class="math display">\[
-\text{FC} = |\text{Trading Gains/Losses}| + |\text{Investment Gains/Losses}|
-\]</span></p>
-<p><strong>Key principle</strong>: Absolute values (| |) ensure that losses don’t artificially reduce the BI. A bank with large trading losses has high operational complexity and should not receive lower capital requirements.</p>
-<p><strong>Interpretation</strong>: The BI captures the scale of a bank’s operations across lending, service provision, and trading activities. Larger BI indicates greater operational exposure.</p>
-</section>
-<section id="component-2-the-business-indicator-component-bic" class="level4">
-<h4 class="anchored" data-anchor-id="component-2-the-business-indicator-component-bic">Component 2: The Business Indicator Component (BIC)</h4>
-<p>The <strong>Business Indicator Component</strong> converts the BI into a baseline capital requirement using a <strong>progressive three-tier structure</strong>. BI is measured in <strong>EUR billions</strong>, and the formulas below produce BIC in <strong>EUR billions</strong> as well:</p>
-<p><strong>Small banks</strong> (BI &lt; €1 billion):</p>
-<p><span class="math display">\[
-\text{BIC} = 0.12 \times \text{BI}
-\]</span></p>
-<p><strong>Medium banks</strong> (€1 billion ≤ BI &lt; €30 billion):</p>
-<p><span class="math display">\[
-\text{BIC} = 0.12 + 0.15 \times (\text{BI} - 1)
-\]</span></p>
-<p><strong>Large banks</strong> (BI ≥ €30 billion):</p>
-<p><span class="math display">\[
-\text{BIC} = 4.47 + 0.18 \times (\text{BI} - 30)
-\]</span></p>
-<p><strong>Understanding the coefficients</strong>:</p>
+<p><strong>Task 2.3: Basel adds the loss history</strong></p>
 <ul>
-<li>Small banks: 12% of BI</li>
-<li>Medium banks: €0.12B base + 15% marginal rate on amounts above €1 billion</li>
-<li>Large banks: €4.47B base + 18% marginal rate on amounts above €30 billion</li>
+<li>The average annual loss comes from Activity 1. Calculate the loss component (LC), the internal loss multiplier (ILM) and the capital under the Basel formula</li>
+<li>Convert the capital into risk-weighted assets</li>
+<li>How much capital does the EU rule save EuroBank? Which banks does it cost capital?</li>
 </ul>
-<p><strong>Why progressive rates?</strong> Operational risk grows faster than bank size. Larger banks face greater organizational complexity, interconnected systems, and systemic importance. The increasing rates (12% → 15% → 18%) reflect this nonlinear risk relationship.</p>
-</section>
-<section id="component-3-historical-loss-data" class="level4">
-<h4 class="anchored" data-anchor-id="component-3-historical-loss-data">Component 3: Historical Loss Data</h4>
-<p>Banks must collect all operational loss events over a <strong>rolling 10-year period</strong>. This includes losses from all seven Basel categories, regardless of amount (though small losses below €20,000 may be excluded).</p>
-<p><span class="math display">\[
-\text{Average Annual Loss} = \frac{\text{Sum of 10 years of losses}}{10}
-\]</span></p>
-<p>This average captures the bank’s actual loss experience, providing a backward-looking measure of operational risk profile.</p>
-</section>
-<section id="component-4-the-loss-component-lc" class="level4">
-<h4 class="anchored" data-anchor-id="component-4-the-loss-component-lc">Component 4: The Loss Component (LC)</h4>
-<p>The <strong>Loss Component</strong> scales historical losses to reflect the capital needed for extreme outcomes:</p>
-<p><span class="math display">\[
-\text{LC} = 15 \times \text{Average Annual Loss (past 10 years)}
-\]</span></p>
-<p><strong>Why multiply by 15?</strong> The multiplier targets a high confidence level (roughly 99.9%) over a one-year horizon, derived from industry-wide loss distributions. The 10-year average captures “normal” losses; multiplying by 15 provides a buffer for rare but severe events. If a bank averaged €10M in annual losses, LC = €150M represents capital for a bad year at very high confidence.</p>
-</section>
-<section id="component-5-the-internal-loss-multiplier-ilm" class="level4">
-<h4 class="anchored" data-anchor-id="component-5-the-internal-loss-multiplier-ilm">Component 5: The Internal Loss Multiplier (ILM)</h4>
-<p>The <strong>Internal Loss Multiplier</strong> adjusts baseline capital (BIC) based on how the bank’s loss experience compares to its size:</p>
-<p><strong>Small banks</strong> (BI &lt; €1 billion):</p>
-<p><span class="math display">\[
-\text{ILM} = 1
-\]</span></p>
-<p>Small banks don’t receive adjustments—their capital equals BIC regardless of loss history.</p>
-<p><strong>Other banks</strong> (BI ≥ €1 billion):</p>
-<p><span class="math display">\[
-\text{ILM} = \ln \left[ e - 1 + \left( \frac{\text{LC}}{\text{BIC}} \right)^{0.8} \right]
-\]</span></p>
-<p>where:</p>
+<p><strong>Task 2.4: How much does the history matter?</strong></p>
+<p>The table at the bottom of the sheet fills in once you have the BIC. It repeats the Basel calculation for losses twice as high, half as high, no losses at all, and the actual history without the largest event.</p>
 <ul>
-<li><span class="math inline">\(e\)</span> = Euler’s constant (≈ 2.718)</li>
-<li><span class="math inline">\(\ln\)</span> = Natural logarithm</li>
+<li>Losses double. By how much does the capital rise?</li>
+<li>A bank with no losses at all: how much capital does it still need?</li>
+<li>How much capital does the largest event cost EuroBank? Until which year?</li>
+<li>Should the capital of a bank depend on its own past losses?</li>
 </ul>
-<p><strong>Understanding ILM behavior</strong>:</p>
+</section>
+<section id="theory-the-standardised-measurement-approach" class="level3">
+<h3 class="anchored" data-anchor-id="theory-the-standardised-measurement-approach">Theory: The Standardised Measurement Approach</h3>
+<p><strong>Step 1: size.</strong> The business indicator (BI) adds up three types of income:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\text{ILDC} &amp;= |\text{Interest Income} - \text{Interest Expense}| + \text{Dividend Income} \\
+\text{SC} &amp;= \text{Fee Income} + \text{Other Operating Income} \\
+\text{FC} &amp;= |\text{Trading Book Result}| + |\text{Banking Book Result}| \\
+\text{BI} &amp;= \text{ILDC} + \text{SC} + \text{FC}
+\end{aligned}
+\]</span></p>
+<ul>
+<li>ILDC = interest, leases and dividend component</li>
+<li>SC = services component, FC = financial component</li>
+<li>Result = net profit or loss. All items are averages of the last three years</li>
+<li>The absolute values mean that a trading loss counts like a trading profit: both show the scale of the activity</li>
+</ul>
+<p>The full rules cap the interest component at 2.25% of interest-earning assets and use the larger of income and expense for fees. The sheet leaves this out.</p>
+<p><strong>Step 2: the business indicator component (BIC).</strong> The rate rises with size, like a progressive tax:</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 27%">
-<col style="width: 17%">
-<col style="width: 14%">
-<col style="width: 41%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>Scenario</th>
-<th>LC/BIC Ratio</th>
-<th>ILM Value</th>
-<th>Interpretation</th>
+<th style="text-align: left;">BI (€ billion)</th>
+<th style="text-align: left;">BIC (€ billion)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Average performance</td>
-<td>LC = BIC</td>
-<td>ILM = 1.0</td>
-<td>No adjustment to capital</td>
+<td style="text-align: left;">Up to 1</td>
+<td style="text-align: left;"><span class="math inline">\(0.12 \times \text{BI}\)</span></td>
 </tr>
 <tr class="even">
-<td>Better than average</td>
-<td>LC &lt; BIC</td>
-<td>ILM &lt; 1.0</td>
-<td>Capital reward (reduction)</td>
+<td style="text-align: left;">1 to 30</td>
+<td style="text-align: left;"><span class="math inline">\(0.12 + 0.15 \times (\text{BI} - 1)\)</span></td>
 </tr>
 <tr class="odd">
-<td>Worse than average</td>
-<td>LC &gt; BIC</td>
-<td>ILM &gt; 1.0</td>
-<td>Capital penalty (increase)</td>
-</tr>
-<tr class="even">
-<td>Perfect record</td>
-<td>LC = 0</td>
-<td>ILM ≈ 0.54</td>
-<td>Maximum 46% capital reduction</td>
-</tr>
-<tr class="odd">
-<td>Very poor record</td>
-<td>LC &gt;&gt; BIC</td>
-<td>ILM &gt;&gt; 1.0</td>
-<td>Unbounded penalty</td>
+<td style="text-align: left;">Above 30</td>
+<td style="text-align: left;"><span class="math inline">\(4.47 + 0.18 \times (\text{BI} - 30)\)</span></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Why this formula?</strong> The logarithmic structure creates:</p>
-<ul>
-<li><strong>Diminishing returns</strong>: Excellent records can’t reduce capital below ILM ≈ 0.54 (46% reduction limit)</li>
-<li><strong>Escalating penalties</strong>: Poor records face increasing penalties with no ceiling</li>
-<li><strong>Incentive alignment</strong>: Improvements in loss performance yield tangible capital relief</li>
-</ul>
-</section>
-<section id="component-6-final-capital-requirement" class="level4">
-<h4 class="anchored" data-anchor-id="component-6-final-capital-requirement">Component 6: Final Capital Requirement</h4>
-<p>The SMA capital requirement combines BIC and ILM:</p>
-<p><span class="math display">\[
-\text{Operational Risk Capital} = \text{BIC} \times \text{ILM}
-\]</span></p>
-<p><strong>Interpretation</strong>:</p>
-<ul>
-<li>Small banks cannot reduce capital below BIC, even with excellent loss history (ILM = 1)</li>
-<li>Medium and large banks can earn capital reductions (ILM &lt; 1) or face penalties (ILM &gt; 1) based on performance</li>
-<li>This structure rewards institutions that invest in operational risk management</li>
-</ul>
-</section>
-</section>
-<section id="activity-2-sma-capital-calculation" class="level3">
-<h3 class="anchored" data-anchor-id="activity-2-sma-capital-calculation">Activity 2: SMA Capital Calculation</h3>
-<p>Navigate to <strong>Activity_2_SMA_Calculator</strong> sheet in your Excel file.</p>
-<p>You will calculate the operational risk capital requirement for <strong>EuroBank</strong>, a medium-sized European bank. The sheet provides a step-by-step template guiding you through all six steps of the SMA calculation.</p>
-<p><strong>Task 2.1</strong>: Calculate the <strong>complete SMA capital requirement</strong> for EuroBank.</p>
-<p><strong>Task 2.2</strong> Interpret EuroBank’s results:</p>
-<ul>
-<li>What is the operational risk capital as a percentage of BI?</li>
-<li>Is ILM greater than or less than 1.0? What does this tell you about EuroBank’s historical loss performance compared to its size?</li>
-</ul>
-<p><strong>Task 2.3</strong> Sensitivity analysis - What if EuroBank’s historical losses had been twice as high?</p>
-<ul>
-<li>Recalculate LC, ILM, and final operational risk capital</li>
-<li>By how much would capital increase (in EUR billions and in %)?</li>
-<li>Is the increase in capital more or less than proportional to the increase in LC? What does this tell you about the nonlinearity of the ILM formula?</li>
-<li>What economic incentive does the ILM structure create for operational risk management?</li>
-</ul>
-</section>
-</section>
-<section id="block-c-preventing-operational-risk-losses" class="level2">
-<h2 class="anchored" data-anchor-id="block-c-preventing-operational-risk-losses">Block C: Preventing Operational Risk Losses</h2>
-<p>While capital protects against losses, <strong>prevention</strong> is far more valuable. Let’s explore how banks proactively manage operational risk.</p>
-<section id="activity-3-risk-controls-and-kris" class="level3">
-<h3 class="anchored" data-anchor-id="activity-3-risk-controls-and-kris">Activity 3: Risk Controls and KRIs</h3>
-<p><strong>Scenario</strong>: Your bank recently experienced an operational loss event:</p>
-<blockquote class="blockquote">
-<p>A trader in the commodities desk accumulated unauthorized positions over six months, resulting in a €42 million loss when market prices moved adversely. The trader concealed the positions by exploiting a gap in the trade confirmation system. The fraud was only discovered when the trader took sick leave and a colleague reviewed the portfolio.</p>
-</blockquote>
-<p><strong>Task 3.1</strong> Which of Basel’s seven categories does this loss fall under?</p>
-<p><strong>Task 3.2</strong> Identify the root causes that enabled this loss to occur, selecting from different dimensions:</p>
-<ul>
-<li><strong>Process failures</strong>: What controls were missing or inadequate?</li>
-<li><strong>System failures</strong>: What technology gaps or weaknesses existed?</li>
-<li><strong>People failures</strong>: What behavioral red flags or oversight gaps were missed?</li>
-</ul>
-<p><strong>Task 3.3</strong> Your risk team has proposed two Key Risk Indicators (KRIs) to detect similar unauthorized trading:</p>
-<p><strong>KRI #1</strong>: Percentage of traders not taking mandatory 10 consecutive days leave annually <em>Threshold</em>: &gt; 15% triggers investigation</p>
-<p><strong>KRI #2</strong>: Number of manual trade confirmation overrides per trader per month <em>Threshold</em>: &gt; 5 overrides triggers investigation</p>
-<p>For each KRI:</p>
-<ul>
-<li>Evaluate effectiveness of each KRI: Would it have detected this fraud? Why or why not?</li>
-<li>Design <strong>one additional KRI</strong> that addresses a gap not covered by KRIs #1 and #2. Specify the metric, threshold, and rationale.</li>
-</ul>
-<p><strong>Task 3.4</strong> Your risk committee proposes three responses to prevent future incidents:</p>
-<ol type="1">
-<li><strong>Invest in prevention</strong>: Upgrade trade monitoring system (€5M upfront cost)</li>
-<li><strong>Accept and insure</strong>: Purchase operational risk insurance with €10M deductible (€2M annual premium)</li>
-<li><strong>Hold capital only</strong>: Allocate SMA capital but no additional controls</li>
-</ol>
-<p>Briefly discuss: When would each approach be most appropriate?</p>
-</section>
-<section id="theory-block-c-risk-control-and-self-assessment-rcsa" class="level3">
-<h3 class="anchored" data-anchor-id="theory-block-c-risk-control-and-self-assessment-rcsa">Theory Block C: Risk Control and Self-Assessment (RCSA)</h3>
-<p><strong>Risk Control and Self-Assessment (RCSA)</strong> is a structured process where business units:</p>
-<ol type="1">
-<li><strong>Identify risks</strong>: Map processes and identify failure points</li>
-<li><strong>Assess impact</strong>: Estimate potential loss frequency and severity</li>
-<li><strong>Evaluate controls</strong>: Review existing safeguards</li>
-<li><strong>Close gaps</strong>: Implement additional controls where needed</li>
-<li><strong>Monitor</strong>: Track effectiveness over time</li>
-</ol>
-<p>Key Risk Indicators (KRIs) serve as <strong>early warning signals</strong> for emerging operational risks. Effective KRIs have these characteristics:</p>
-<ul>
-<li><strong>Forward-looking</strong>: Predict problems before they materialize</li>
-<li><strong>Measurable</strong>: Objective, quantifiable metrics</li>
-<li><strong>Actionable</strong>: Clear threshold triggers investigation</li>
-<li><strong>Relevant</strong>: Directly linked to specific risk types</li>
-</ul>
-<p><strong>Common KRI Examples</strong>:</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 18%">
-<col style="width: 60%">
-<col style="width: 20%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: center;">Risk Type</th>
-<th style="text-align: center;">KRI Example</th>
-<th style="text-align: center;">Warning Threshold</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: center;">Internal Fraud</td>
-<td style="text-align: center;">% employees not taking 10+ consecutive leave days</td>
-<td style="text-align: center;">&gt; 15%</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">System Failures</td>
-<td style="text-align: center;">System downtime hours per month</td>
-<td style="text-align: center;">&gt; 8 hours</td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;">Process Errors</td>
-<td style="text-align: center;">Failed transaction rate</td>
-<td style="text-align: center;">&gt; 0.5%</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">Cyber Risk</td>
-<td style="text-align: center;">Phishing click rate in training</td>
-<td style="text-align: center;">&gt; 10%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;">Turnover Risk</td>
-<td style="text-align: center;">Staff turnover in critical functions</td>
-<td style="text-align: center;">&gt; 20% annually</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">Oversight Risk</td>
-<td style="text-align: center;">Supervisor-to-staff ratio</td>
-<td style="text-align: center;">&lt; 1:12</td>
-</tr>
-</tbody>
-</table>
-<div class="callout callout-style-default callout-tip callout-titled" title="Key Insight">
+<div class="callout callout-style-default callout-note callout-titled" title="The European Union Stops Here">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Key Insight
+The European Union Stops Here
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Unlike credit or market risk, operational risk cannot be diversified away or hedged. It must be <strong>prevented, monitored, and capitalized</strong>. This makes operational risk management fundamentally about <strong>organizational culture, processes, and systems</strong>—not just quantitative models.</p>
+<p>A Basel standard becomes binding only when a country writes it into its own law, and it leaves some choices to the country. One of them is to switch off the loss history for all banks. The European Union has done so: since January 2025 the operational risk capital of an EU bank is its BIC, whatever its losses. The United Kingdom made the same choice. A bank cannot pick the version it prefers; it follows the law of the country where it is licensed.</p>
+<p>Banks in the EU still have to collect and report their loss data. The capital is simpler and more stable, but a bank with good controls gets nothing for them.</p>
+</div>
+</div>
+<p><strong>Step 3: the loss history (Basel).</strong></p>
+<p><span class="math display">\[
+\text{LC} = 15 \times \text{Average Annual Loss}
+\qquad\qquad
+\text{ILM} = \ln\!\left[e - 1 + \left(\frac{\text{LC}}{\text{BIC}}\right)^{0.8}\right]
+\]</span></p>
+<ul>
+<li>LC = loss component, from the operational losses of the last ten years</li>
+<li>ILM = internal loss multiplier</li>
+<li><span class="math inline">\(e\)</span> = 2.718, <code>EXP(1)</code> in Excel; <span class="math inline">\(\ln\)</span> = natural logarithm, <code>LN</code></li>
+</ul>
+<p><strong>Step 4: capital and risk-weighted assets.</strong></p>
+<p><span class="math display">\[
+\text{Operational Risk Capital} =
+\begin{cases}
+\text{BIC} &amp; \text{in the EU} \\
+\text{BIC} \times \text{ILM} &amp; \text{under the Basel formula}
+\end{cases}
+\]</span></p>
+<p><span class="math display">\[
+\text{RWA} = 12.5 \times \text{Capital}
+\]</span></p>
+<p>How the multiplier behaves:</p>
+<ul>
+<li>LC = BIC gives ILM = 1. This is the “average” bank: its losses are in line with its size</li>
+<li>No losses at all give ILM = <span class="math inline">\(\ln(e - 1)\)</span> = 0.54. A clean record saves at most 46% of the capital</li>
+<li>The ILM rises more slowly than the losses. One very large event raises the capital, but far less than in proportion</li>
+<li>A loss stays in the calculation for ten years, then it drops out</li>
+<li>Banks with a BI below €1 billion use ILM = 1 everywhere</li>
+</ul>
+<p>Multiplying the capital by 12.5 (= 1 / 8%) turns it into risk-weighted assets, so that it can be added to the risk-weighted assets for credit and market risk. Week 11 continues with EuroBank’s Basel figure.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Banks and Insurers">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Banks and Insurers
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 36%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Bank (Basel III)</th>
+<th style="text-align: left;">Insurer (Solvency II)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Definition</td>
+<td style="text-align: left;">Processes, people, systems, external events</td>
+<td style="text-align: left;">The same</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Includes, excludes</td>
+<td style="text-align: left;">Includes legal risk; excludes strategy, reputation</td>
+<td style="text-align: left;">The same</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Measure of size</td>
+<td style="text-align: left;">Business indicator (income)</td>
+<td style="text-align: left;">Premiums and technical provisions</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Standard formula</td>
+<td style="text-align: left;">BIC × ILM; in the EU the BIC alone</td>
+<td style="text-align: left;">About 3–4% of premiums, at most 30% of the basic capital requirement</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Own loss history</td>
+<td style="text-align: left;">Yes (ILM), not in the EU</td>
+<td style="text-align: left;">No, unless the insurer uses an internal model</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Internal view</td>
+<td style="text-align: left;">ICAAP</td>
+<td style="text-align: left;">ORSA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IT and cyber risk</td>
+<td style="text-align: left;">DORA, since January 2025</td>
+<td style="text-align: left;">DORA, since January 2025</td>
+</tr>
+</tbody>
+</table>
+<p>Both formulas measure size, not the quality of controls. Supervisors judge the controls separately and can add capital on top.</p>
+</div>
+</div>
+<p><strong>Key Takeaway:</strong> The SMA is a formula of size, with a correction for losses that the EU has dropped. With the correction the capital looks backwards: it reacts ten years long to a loss that has already happened and not at all to a risk that is building up. Without it the capital says nothing about how well the bank is run.</p>
+</section>
+</section>
+<section id="block-c-preventing-losses" class="level2">
+<h2 class="anchored" data-anchor-id="block-c-preventing-losses">Block C: Preventing Losses</h2>
+<p>Capital absorbs a loss after it has happened. For most operational risks it is cheaper to stop the event. Nobody earns a return for bearing operational risk, so there is no reason to keep more of it than prevention would cost.</p>
+<section id="case-study-société-générale-january-2008" class="level3">
+<h3 class="anchored" data-anchor-id="case-study-société-générale-january-2008">Case Study: Société Générale (January 2008)</h3>
+<p>Jérôme Kerviel joined Société Générale in 2000 and worked in the middle office, where trades are checked and booked. In 2005 he became a junior trader on a desk that arbitraged small price differences between equity index futures. The desk was supposed to carry almost no market risk.</p>
+<ul>
+<li><strong>2005–2007:</strong> Kerviel takes large one-way bets on European equity indices. He enters fictitious trades that appear to hedge them, and cancels and replaces them before they have to be confirmed</li>
+<li><strong>End of 2007:</strong> his hidden positions show a profit of €1.4 billion, which he conceals as well</li>
+<li><strong>November 2007:</strong> the derivatives exchange Eurex questions his trading. He answers, and the matter is closed</li>
+<li><strong>Internal controls</strong> raise about 75 alerts over two years. Each is closed after his explanation. He takes almost no holiday in 2007</li>
+<li><strong>18–19 January 2008:</strong> the bank discovers positions of about €50 billion, more than its equity</li>
+<li><strong>21–23 January 2008:</strong> the bank closes the positions in a falling market. The loss is <strong>€4.9 billion</strong></li>
+<li><strong>Later in 2008:</strong> the French banking supervisor fines the bank €4 million for weak internal controls</li>
+</ul>
+<p><strong>Discussion:</strong></p>
+<ul>
+<li>Which of the seven event types is this?</li>
+<li>Name one failure of processes, one of systems and one of people that made it possible</li>
+<li>The bank considers two key risk indicators. KRI 1: the share of traders who have not taken ten consecutive days of leave in a year. KRI 2: the number of cancelled or amended trades per trader per month. Would each of them have exposed Kerviel? Design a third indicator for a gap that these two leave open</li>
+<li>In 2007 the desk reported unusually high profits. Is an unexpected profit a warning sign?</li>
+<li>The bank can invest in trade monitoring, buy insurance against rogue trading, or hold capital and accept the risk. Which answer fits this type of event?</li>
+</ul>
+</section>
+<section id="theory-controls-and-key-risk-indicators" class="level3">
+<h3 class="anchored" data-anchor-id="theory-controls-and-key-risk-indicators">Theory: Controls and Key Risk Indicators</h3>
+<p><strong>Three lines of defence:</strong> the business unit owns its risks and controls (first line), risk management and compliance set the rules and challenge the business (second line), internal audit checks both (third line).</p>
+<p><strong>Risk and control self-assessment (RCSA):</strong> each business unit lists its processes, the ways each can fail, the likely frequency and severity, and the controls in place. The result is a map of the risks that have not turned into losses yet, which loss data cannot show.</p>
+<p><strong>Key risk indicators (KRIs):</strong> numbers that move before the loss does. A useful KRI is measured regularly, has a threshold that triggers an action, and points to a specific risk.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 76%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Risk</th>
+<th style="text-align: left;">Key risk indicator</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Internal fraud</td>
+<td style="text-align: left;">Traders without two consecutive weeks of leave</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Internal fraud</td>
+<td style="text-align: left;">Cancelled and amended trades per trader</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Execution</td>
+<td style="text-align: left;">Share of payments processed by hand; unreconciled items</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IT failure</td>
+<td style="text-align: left;">Hours of system downtime; failed software changes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cyber risk</td>
+<td style="text-align: left;">Share of staff who click on a test phishing e-mail</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">People</td>
+<td style="text-align: left;">Staff turnover in control functions; open vacancies</td>
+</tr>
+</tbody>
+</table>
+<p>An indicator works only if someone has to act when it crosses the threshold. At Société Générale the alerts existed and were closed one by one, with no one looking at all of them together.</p>
+<p><strong>Four answers to a risk:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 43%">
+<col style="width: 48%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Answer</th>
+<th style="text-align: left;">How</th>
+<th style="text-align: left;">Fits</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Avoid</td>
+<td style="text-align: left;">Leave the product or the market</td>
+<td style="text-align: left;">Risk far larger than the business is worth</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Reduce</td>
+<td style="text-align: left;">Controls, automation, limits, training</td>
+<td style="text-align: left;">Frequent losses; rare losses that controls can stop</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Transfer</td>
+<td style="text-align: left;">Insurance, outsourcing</td>
+<td style="text-align: left;">Rare, large events with an external cause</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Accept</td>
+<td style="text-align: left;">Budget for it and hold capital</td>
+<td style="text-align: left;">What remains after the other three</td>
+</tr>
+</tbody>
+</table>
+<p>Insurance has limits: a deductible, a ceiling, and exclusions for acts that senior management should have prevented. Outsourcing moves the work but not the responsibility.</p>
+<p><strong>Key Takeaway:</strong> Large operational losses rarely come as a surprise to the whole organisation. Usually someone had seen a signal, and no one had the duty to act on it.</p>
+</section>
+<section id="case-study-tsb-april-2018" class="level3">
+<h3 class="anchored" data-anchor-id="case-study-tsb-april-2018">Case Study: TSB (April 2018)</h3>
+<p>TSB, a British retail bank with 5.2 million customers, moved its customer accounts from the systems of its former owner Lloyds to a new platform built by an IT company of its new owner, the Spanish bank Sabadell.</p>
+<ul>
+<li><strong>20–22 April 2018:</strong> the data are migrated over one weekend</li>
+<li><strong>The following weeks:</strong> a large share of the customers cannot use online and mobile banking; some see the accounts of other people. Branches and call centres are overwhelmed, and fraudsters use the confusion</li>
+<li><strong>Cost:</strong> £330 million for compensation, extra staff, fraud losses and fees not charged. The chief executive leaves in September 2018</li>
+<li><strong>December 2022:</strong> the two British regulators fine TSB £48.65 million for failures in managing the project and its outsourcing</li>
+</ul>
+<p><strong>Discussion:</strong></p>
+<ul>
+<li>Which of the seven event types is this? Which other event types followed from it?</li>
+<li>The platform was built and tested by a company of the same group. Who was responsible for the risk?</li>
+<li>Which key risk indicators could a bank watch before a migration of this kind?</li>
+<li>The fine was small next to the £330 million. What was the rest, and what does this say about where the cost of an operational event comes from?</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="DORA">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+DORA
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The EU’s Digital Operational Resilience Act has applied since 17 January 2025 to banks, insurers and investment firms. It requires them to manage IT risk within one framework, report major incidents, test their resilience, and keep a register of their IT suppliers. Critical suppliers, such as large cloud providers, come under direct European oversight.</p>
 </div>
 </div>
 </section>
 </section>
 <section id="key-takeaways" class="level2">
 <h2 class="anchored" data-anchor-id="key-takeaways">Key Takeaways</h2>
-<ol type="1">
-<li><p><strong>Operational risk is heterogeneous</strong>: Seven distinct Basel categories show different frequency/severity patterns, from high-frequency processing errors to low-frequency cyber incidents, each requiring tailored management approaches.</p></li>
-<li><p><strong>Heavy-tailed distributions</strong>: Most operational losses are small, but rare extreme losses (like ransomware attacks) drive capital requirements. This pattern challenges traditional statistical modeling approaches.</p></li>
-<li><p><strong>SMA balances size and experience</strong>: The Standardized Measurement Approach sets capital based on bank size (BIC) adjusted for actual loss history (ILM). Banks with better operational risk management earn lower capital requirements through ILM &lt; 1.</p></li>
-<li><p><strong>Prevention is more valuable than capital</strong>: While SMA capital provides a buffer, proactive controls and early warning systems (KRIs) prevent losses from occurring. A €5M investment in trade monitoring systems can prevent a €42M fraud.</p></li>
-<li><p><strong>Operational risk management is organizational, not just quantitative</strong>: Unlike market or credit risk, operational risk cannot be hedged or diversified away. Effective management requires strong processes, system controls, employee oversight, and organizational culture—not just mathematical models.</p></li>
-</ol>
+<ul>
+<li><p><strong>Event types:</strong> Operational risk covers seven very different types of event. They differ in how often they happen and in how much they cost.</p></li>
+<li><p><strong>The tail:</strong> Frequent events are small and predictable. A handful of rare events accounts for most of the loss, and the bank’s own data say little about them.</p></li>
+<li><p><strong>Capital:</strong> Under the SMA the capital depends on the size of the bank and on its losses of the last ten years. In the EU it depends on size alone.</p></li>
+<li><p><strong>Prevention:</strong> Operational risk earns no return. Controls, indicators and clear responsibility come first; insurance and capital cover what is left.</p></li>
+<li><p><strong>Link to Week 11:</strong> Operational risk capital times 12.5 gives risk-weighted assets, which enter the capital ratio next to credit and market risk.</p></li>
+</ul>
 
 
 </section>
