@@ -558,5 +558,45 @@
     "crumbs": [
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Bank Regulation and Economic Capital</span>"
     ]
+  },
+  {
+    "objectID": "week_12.html",
+    "href": "week_12.html",
+    "title": "12  Test 2: Liquidity, Credit, Operational Risk and Capital",
+    "section": "",
+    "text": "Test Overview\nDuration: 70 minutes\nTotal Points: 25 points\nCovers: Weeks 8–11 (liquidity risk, credit risk, operational risk, bank regulation and economic capital)",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Test 2: Liquidity, Credit, Operational Risk and Capital</span>"
+    ]
+  },
+  {
+    "objectID": "week_12.html#test-structure",
+    "href": "week_12.html#test-structure",
+    "title": "12  Test 2: Liquidity, Credit, Operational Risk and Capital",
+    "section": "Test Structure",
+    "text": "Test Structure\n\nPart A: Multiple Choice (13 points)\n\n26 questions × 0.5 points each\nFour options (a, b, c, d), only one correct\nNo negative points for wrong answers\nCovers the theory and the case studies of course topics 8-11\n\n\n\n\n\n\n\n\n\n\nWeek\nTopic\nQuestions\nCase studies\n\n\n\n\n8\nLiquidity risk\n6\nSilicon Valley Bank, Archegos\n\n\n9\nCredit risk\n7\nLehman Brothers, Ford\n\n\n10\nOperational risk\n6\nSociété Générale, TSB\n\n\n11\nRegulation and economic capital\n7\nNorthern Rock, Credit Suisse\n\n\n\nSome questions ask for a short calculation, for example a RAROC or a diversified economic capital.\n\n\nPart B: Excel Calculations (12 points)\n\n6 calculation problems × 2 points each\nDataset file will be provided: exam_2.xlsx, with one sheet per problem\nAll calculations must be performed in Excel\nExcel file will be uploaded to the information system showing all calculations with formulas\n\n\n\n\n\n\n\n\n\n\n#\nWeek\nProblem\nWhat you calculate\n\n\n\n\n1\n8\nWalking the order book\nAverage price of a market order, cost in % of the mid price, spread cost and market impact\n\n\n2\n8\nLiquidity Coverage Ratio\nHQLA with haircuts and the Level 2 cap, net cash outflows with the inflow cap, LCR\n\n\n3\n9\nExpected loss\nEAD with the credit conversion factor, LGD, expected loss of each loan and of the portfolio\n\n\n4\n9\nPD from a credit spread\nHazard rate from spread and recovery rate, PD over a given horizon, conditional PD\n\n\n5\n10\nSMA capital\nBusiness indicator, BIC (capital in the EU), ILM and capital under Basel, risk-weighted assets\n\n\n6\n11\nCapital ratios and a loss\nTotal RWA, CET1 ratio and leverage ratio, the ratio after a loss, the AT1 trigger\n\n\n\nEach problem follows an activity of the seminar. Practise with the seminar workbooks of Weeks 8–11.\nGiven on the sheets: haircuts, run-off and inflow rates, risk weights, capital requirements and buffers, and the SMA coefficients. Formulas are not given; put them on your cheatsheet.\n\n\nTheory Only\nThe following topics can appear in Part A, but not as a calculation in Part B:\n\nWeek 8: liquidity-adjusted VaR, time to liquidate, NSFR, margin calls and liquidity spirals\nWeek 9: Merton model and distance to default, rating migration, credit VaR\nWeek 10: frequency and severity of losses, controls and key risk indicators\nWeek 11: Basel I to Basel III, economic capital and diversification, RAROC",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Test 2: Liquidity, Credit, Operational Risk and Capital</span>"
+    ]
+  },
+  {
+    "objectID": "week_12.html#allowed-materials",
+    "href": "week_12.html#allowed-materials",
+    "title": "12  Test 2: Liquidity, Credit, Operational Risk and Capital",
+    "section": "Allowed Materials",
+    "text": "Allowed Materials\n✅ Handwritten cheatsheet: One side of A4 paper, handwritten (not printed), original work only\n✅ Excel: Use for calculations, must show formulas (no hardcoded values)\n✅ Calculator: Basic or scientific calculator\n❌ Not allowed: Printed materials, lecture notes, textbooks, communication devices, internet browsing, AI tools",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Test 2: Liquidity, Credit, Operational Risk and Capital</span>"
+    ]
+  },
+  {
+    "objectID": "week_12.html#important-notes",
+    "href": "week_12.html#important-notes",
+    "title": "12  Test 2: Liquidity, Credit, Operational Risk and Capital",
+    "section": "Important Notes",
+    "text": "Important Notes\n\nExpress ratios, rates and probabilities as decimal numbers (e.g., 0.12345 for 12.345%)\nExpress amounts in the units used on the sheet\nRound calculations to 5 decimal places\nShow all work in Excel - formulas must be visible for potential partial credit\nAttempting all questions is better than leaving blanks (no penalties)\n\nGood luck!",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Test 2: Liquidity, Credit, Operational Risk and Capital</span>"
+    ]
   }
 ]
